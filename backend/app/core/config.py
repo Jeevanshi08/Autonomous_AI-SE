@@ -23,7 +23,7 @@ class Settings(BaseSettings):
     access_token_expire_minutes: int = 30
     
     google_api_key: str | None = None
-    gemini_model: str = "gemini-2.5-pro"
+    gemini_model: str = "gemini-3.8-flash"
     gemini_fast_model: str = "gemini-3.5-flash-lite"
 
     model_config = SettingsConfigDict(
